@@ -1,0 +1,6 @@
+# Demo build: crawling is allowed so search engines can read the page's
+# <meta name="robots" content="noindex, nofollow">. Blocking crawling here would
+# hide that tag. On a real launch, switch INDEXABLE to true in src/content/site.ts
+# and add: Sitemap: https://www.jswpaints.in/sitemap.xml
+User-agent: *
+Allow: /
